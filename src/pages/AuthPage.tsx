@@ -154,9 +154,6 @@ export default function AuthPage({ onSubmit, onSocial }: Props) {
               <path d="M95 106q10-14 20 0t20 0t20 0" />
               <path d="M126 204a4 4 0 0 1 8 0a9 9 0 0 1-18 0a14 14 0 0 1 28 0" />
               <path d="M214 212v18M205 221h18M108 26v12M102 32h12" />
-              {/* brain */}
-              <path d="M46 82q-10-8-18 2q-12 0-10 12q-8 10 4 16q2 12 16 8q6 6 10 0q4 6 12 0q14 4 16-8q12-6 4-16q2-12-10-12q-8-10-18-2z" />
-              <path d="M49 82v38M38 92q10 0 6 9M28 104q8-6 14 4M60 92q-10 0-6 9M70 104q-8-6-14 4" />
             </g>
           </pattern>
         </defs>
