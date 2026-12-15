@@ -1,5 +1,15 @@
-function Dashboard() {
-  return <h1>Dashboard</h1>;
-}
+import StatsGrid from "../components/StatGrid";
+import MasteryByConcept from "../components/MasterByConcept";
+import RecommendedNext from "../components/RecommendedNext";
 
-export default Dashboard;
+export default function Dashboard() {
+  return (
+    <div className="db">
+      <StatsGrid />
+      <div className="db-lower">
+        <MasteryByConcept />
+        <RecommendedNext />
+      </div>
+    </div>
+  );
+}
