@@ -2,13 +2,6 @@ import { useEffect, useState } from "react";
 import { getHeroData, type HeroData } from "../data/hero";
 import Bookshelf, { type Chapter } from "./Bookshelf";
 
-function getGreeting() {
-  const hour = new Date().getHours();
-  if (hour < 12) return "Good morning";
-  if (hour < 17) return "Good afternoon";
-  return "Good evening";
-}
-
 export default function Hero({
   onOpenChapter,
 }: {
